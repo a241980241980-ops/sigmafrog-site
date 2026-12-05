@@ -14,9 +14,9 @@
 
 <main class="prose">
 <h1>Privacy Policy</h1>
-<p class="meta">Effective date: November 24, 2026 · Publisher: Sigma Color Grading</p>
+<p class="meta">Effective date: [PUBLISH DATE] · Publisher: Sigma Color Grading</p>
 
-<p class="lead">Sigmafrog is a macOS app that downloads Google Drive files and folders you choose to your Mac. It runs entirely on your computer. Sigma Color Grading does not operate any server that receives your Google data, and we never see your files.</p>
+<p class="lead">Sigmafrog is a macOS app that downloads files and folders you choose from Google Drive, OneDrive and Dropbox to your Mac. It runs entirely on your computer. Sigma Color Grading does not operate any server that receives your Google data, and we never see your files.</p>
 
 <h2>1. Google user data we access</h2>
 <p>When you sign in with Google, Sigmafrog asks for one permission:</p>
@@ -33,15 +33,25 @@
   <li>Checking that each downloaded file is complete. For every download you choose how: by file type (the default), while downloading, by reading the file back from your disk after it is saved, or by size only. Verification compares the file with the size and, where Drive provides one, the MD5 checksum that Google Drive reports, and the app shows you the result for each file. Google Docs, Sheets and Slides files have no checksum and are not downloaded.</li>
 </ul>
 
+<h2 id="public-links">2a. Public links without signing in</h2>
+<p>You can paste a public share link without signing in to any account. In that case Sigmafrog asks the service that hosts the link for the list of files behind it and downloads the ones you choose:</p>
+<ul>
+  <li><strong>Google Drive links</strong> are read with Sigmafrog's own Google API key. Google receives the link's file or folder ID; no Google account is involved and no Google user data is accessed.</li>
+  <li><strong>OneDrive links</strong> are read anonymously through Microsoft's OneDrive servers.</li>
+  <li><strong>Dropbox links</strong> are read through Dropbox's servers using Sigmafrog's own Dropbox app key, without signing in. When you choose to fetch a whole Dropbox folder first, it is saved as a temporary file in Sigmafrog's app data folder so you can pick what to keep; it is deleted when you finish or cancel, and any leftover is removed automatically after one day.</li>
+</ul>
+<p>Sigmafrog does not ask for or store any Microsoft or Dropbox account information.</p>
+
 <h2>3. Where data is stored</h2>
 <ul>
   <li><strong>Downloaded files</strong> are saved only to the location you choose on your Mac.</li>
   <li><strong>Sign-in tokens</strong> are stored on your Mac, encrypted with a key kept in your macOS Keychain.</li>
   <li><strong>Download queue, history and added links</strong> (Drive file IDs, names, sizes, checksums, destination paths, progress, the verification option you chose and each file's verification result) are stored in Sigmafrog's app data folder on your Mac so you can manage and resume downloads. If a history file is damaged, a backup copy is kept in the same folder.</li>
+  <li><strong>App preferences</strong> such as the interface mode and appearance theme you choose are stored in the standard macOS preferences for Sigmafrog.</li>
   <li><strong>Drive file lists you browse</strong> are kept in memory only while Sigmafrog is open and are never written to disk.</li>
   <li><strong>Partial downloads</strong> are kept as temporary files in your destination folder while a download is in progress or paused, so it can resume. They are removed when the download completes, when you stop a download and choose to delete them, or when you clear the job or use Clear All Data.</li>
 </ul>
-<p>None of this data is sent to Sigma Color Grading or to any third party. Sigmafrog connects only to Google's servers to sign you in and download your files. Internally, the app runs a helper process that listens only on your own Mac (127.0.0.1) and cannot be reached from the network.</p>
+<p>None of this data is sent to Sigma Color Grading or to any third party. Sigmafrog connects only to the service that hosts the files you choose (Google, Microsoft OneDrive or Dropbox) and, to check for app updates, to this website (<code>a241980241980-ops.github.io</code>). An update check only downloads the update list; it sends no information about you or your files beyond what any web request contains, and you can turn automatic checks off in the app menu. Internally, the app runs a helper process that listens only on your own Mac (127.0.0.1) and cannot be reached from the network.</p>
 
 <h2>4. Retention</h2>
 <p>Sign-in tokens are kept until you sign out. Signing out deletes them from your Mac and asks Google to revoke Sigmafrog's access. If you revoke access from your Google Account instead, the stored tokens stop working; signing out then deletes them. If sign-in for your version of Sigmafrog is disabled (for example, when a beta version ends), Sigmafrog deletes the stored tokens automatically the next time it tries to use them.</p>
@@ -62,7 +72,7 @@
 </ul>
 
 <h2>8. Security</h2>
-<p>All connections to Google use HTTPS. Stored tokens are encrypted with a key held in the macOS Keychain. Because Sigmafrog has no server of its own, there is no copy of your data held by us that could be exposed.</p>
+<p>All connections to Google, Microsoft, Dropbox and this website use HTTPS, and app updates are verified with a digital signature before they are installed. Stored tokens are encrypted with a key held in the macOS Keychain. Because Sigmafrog has no server of its own, there is no copy of your data held by us that could be exposed.</p>
 
 <h2>9. Children</h2>
 <p>Sigmafrog is not directed to children under 13 and does not knowingly collect their data.</p>
