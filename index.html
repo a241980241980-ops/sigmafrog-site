@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sigmafrog</title>
-<meta name="description" content="Sigmafrog downloads Google Drive links to your Mac — no zipping, original folders kept, every file checked.">
+<meta name="description" content="Sigmafrog downloads Google Drive, OneDrive and Dropbox links to your Mac — no zipping, original folders kept, every file checked.">
 <link rel="canonical" href="https://sigmafrog.app/">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -17,12 +17,12 @@
 <section class="hero">
   <span class="eyebrow">For macOS</span>
   <h1>Paste a Drive link. Get the files.</h1>
-  <p>Sigmafrog downloads Google Drive files and folders straight to your Mac — no browser zipping, original folder structure kept, and every file checked after it lands. Built for editors, colorists and studios who receive footage by Drive link.</p>
+  <p>Sigmafrog downloads Google Drive files and folders — and public OneDrive and Dropbox links — straight to your Mac, with no browser zipping, original folder structure kept, and every file checked after it lands. Built for editors, colorists and studios who receive footage by cloud link.</p>
   <div class="cta">
     
     <a class="btn ghost" href="privacy.html">Privacy Policy</a>
   </div>
-  <p class="note">Requires a Google account. Sigmafrog only reads and downloads — it never changes your Drive.</p>
+  <p class="note">Sign in with Google to browse and upload. Sigmafrog never edits, moves or deletes the files already in your Drive.</p>
 </section>
 
 <div class="window">
@@ -33,7 +33,7 @@
 <section class="section" id="how">
   <h2>How it works</h2>
   <div class="steps">
-    <div class="step"><h3>Sign in with Google</h3><p>One-time sign-in in your browser. Sigmafrog asks for read-only access.</p></div>
+    <div class="step"><h3>Sign in with Google</h3><p>One-time sign-in in your browser. Sigmafrog asks to view and download your Drive files, and to add the files you upload with it.</p></div>
     <div class="step"><h3>Add links</h3><p>Paste links or drag them into the window. Shared files and folders are both supported.</p></div>
     <div class="step"><h3>Choose a folder</h3><p>Files download in parallel to where you want them, in their original folders.</p></div>
   </div>
@@ -44,6 +44,7 @@
   <div class="feats">
     <div><h3>No zip files</h3><p>Folders arrive as folders, not as split archives from the browser.</p></div>
     <div><h3>Browse your Drive</h3><p>Sign in to browse My Drive, Shared with me, shared drives, Recent and Starred, then download with one click.</p></div>
+    <div><h3>Upload to your Drive</h3><p>Choose files or folders on your Mac and a Google Drive folder. The folder structure is kept and every upload is checked.</p></div>
     <div><h3>Many links, one queue</h3><p>Manage every download in one list: pause, resume, retry, open in Finder.</p></div>
     <div><h3>Checked on arrival</h3><p>Each file is compared with Google Drive's size and checksum, so a broken or missing clip shows up now, not in the edit.</p></div>
     <div><h3>Simple by design</h3><p>One window. Sensible defaults. Nothing to configure before your first download.</p></div>
@@ -55,7 +56,8 @@
   <div class="privacy">
     <ul>
       <li>Sigmafrog uses the <code>drive.readonly</code> permission only to browse your Drive, list and download the files you choose or add by link, and to check them after download.</li>
-      <li>It has no server of its own. Files, encrypted sign-in tokens and download history stay on your Mac; nothing is sent to us or to anyone else.</li>
+      <li>It uses the <code>drive.file</code> permission only to upload the files you choose to the Drive folder you choose. This permission covers only files you use with Sigmafrog, not the rest of your Drive.</li>
+      <li>It has no server of its own. Files, encrypted sign-in tokens and download history stay on your Mac; nothing is sent to us. Uploads go straight from your Mac to your own Google Drive.</li>
       <li>No ads, no selling of data, no AI training on your files.</li>
     </ul>
     <p class="callout">Sigmafrog's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
